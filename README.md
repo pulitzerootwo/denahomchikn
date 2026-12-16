@@ -17,7 +17,7 @@
 
  <br> ‎You're welcome to sit with me at anytime!
  
- <br> DNI proship, school shooter skins/sympathizers, pedos, general freaks etc. Don't bring up stupid old drama either nobody gaf about that
+ <br> no DNI i don't give a fuck just don't be weird
 
 
   <br> <img src='https://i.imgur.com/86zxnx5.gif'>
