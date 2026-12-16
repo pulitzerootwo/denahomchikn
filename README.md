@@ -1,8 +1,8 @@
 <div align='center'> 
   <p><img src='https://internetbee.neocities.org/image/art/pixels/Daft-Punk/Daft-Punk_Discovery_2x.gif'
 
- <br> ‎(<i>he/she</i>)
- <br> <sup>comics, MGS, horror, sci-fi,</sup> <sup><a href="https://rentry.co/spikespiegels">& more!!</a> </sup>
+ <br> ‎(<i>he/him</i>)
+ <br> <sup>comics, movies, horror, sci-fi,</sup> <sup><a href="https://rentry.co/spikespiegels">& more!!</a> </sup>
 
 
   <p><img src='https://64.media.tumblr.com/0ea6c22171fb219a2d668603302c0b8c/tumblr_oorhn3NFBS1v3aw67o3_500.gifv'>
